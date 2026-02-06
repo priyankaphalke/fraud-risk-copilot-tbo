@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Fraud Risk Copilot</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+    <script>
+        function showLoading() {
+            document.getElementById("loading").style.display = "block";
+        }
+    </script>
+</head>
+<body>
+
+<h2>🛡️ AI Fraud & Credit Risk Copilot</h2>
+<p class="subtitle">
+    AI-powered reasoning engine to assess fraud & credit risk in B2B travel platforms
+</p>
+
+<form method="post" onsubmit="showLoading()">
+    <input 
+        type="text" 
+        name="query"
+        placeholder="Agency has rapid bookings, cancellations, VPN usage"
+        required
+    >
+    <button type="submit">Assess Risk</button>
+</form>
+
+<!-- AI THINKING -->
+<div id="loading" class="loading">
+    🤖 AI is analyzing behavioral signals...
+</div>
+
+{% if result %}
+<div class="card">
+
+    <div class="header">
+        <h3>🔍 Risk Assessment Result</h3>
+        <span class="badge {{ result.risk_level | lower | replace(' ', '-') }}">
+            {{ result.risk_level }}
+        </span>
+    </div>
+
+    <p><b>📊 Risk Score:</b> {{ result.risk_score }} / 100</p>
+    <p><b>⚙️ Recommended Action:</b> {{ result.action }}</p>
+
+    <h4>🧠 AI Reasoning (Explainability)</h4>
+    <ul>
+        {% for r in result.reasons %}
+            <li>{{ r }}</li>
+        {% endfor %}
+    </ul>
+
+</div>
+{% endif %}
+
+</body>
+</html>

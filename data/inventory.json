@@ -1,0 +1,26 @@
+{
+  "flights": {
+    "direct": {
+      "type": "Direct Flight",
+      "price": "Rs. 25,000"
+    },
+    "cheap": {
+      "type": "1-Stop Budget Flight",
+      "price": "Rs. 18,000"
+    }
+  },
+  "hotels": {
+    "family": {
+      "name": "Family Comfort Inn",
+      "price": "Rs. 3,500/night"
+    },
+    "budget": {
+      "name": "Budget Stay",
+      "price": "Rs. 1,500/night"
+    },
+    "luxury": {
+      "name": "Luxury Grand Hotel",
+      "price": "Rs. 8,000/night"
+    }
+  }
+}
