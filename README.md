@@ -5,6 +5,11 @@ This project is a prototype built for **TBO VoyageHack 3.0** under the
 
 It demonstrates how AI can **reason about fraud risk** using multiple behavioural signals instead of static rules.
 
+## 🎥 Demo Video
+
+Watch the working prototype demo here:  
+👉 https://drive.google.com/file/d/15_uQX10mw98v2ZJrs2K74ybOtNAwRtjo/view?usp=drive_link
+
 ---
 
 ## ❓ Problem
@@ -113,3 +118,4 @@ http://localhost:5000
 ## ⚠️ Disclaimer
 
 All data used in this prototype is **synthetic** and created only for demonstration purposes.
+
