@@ -8,7 +8,7 @@ It demonstrates how AI can **reason about fraud risk** using multiple behavioura
 ## 🎥 Demo Video
 
 Watch the working prototype demo here:  
-👉 https://drive.google.com/file/d/15_uQX10mw98v2ZJrs2K74ybOtNAwRtjo/view?usp=drive_link
+👉 https://drive.google.com/file/d/1cze_WCTFT1hmNzOt76dMe6jdG1YhDD1y/view?usp=drive_link
 
 ---
 
@@ -118,4 +118,5 @@ http://localhost:5000
 ## ⚠️ Disclaimer
 
 All data used in this prototype is **synthetic** and created only for demonstration purposes.
+
 
